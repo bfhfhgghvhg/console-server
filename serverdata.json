@@ -1,0 +1,12 @@
+{
+    "min-console-version": "1.0.0",
+    "admins": [
+        {
+            "name": "lac_ot",
+            "user-id": "4120E80FA536F786"
+        }
+    ],
+    "super-admins": [
+        "lac_ot"
+    ]
+}
